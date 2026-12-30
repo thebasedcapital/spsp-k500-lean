@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "spsp-k500-lean: Machine-Checked Proof of the Strongest Known Prime Imposter, Verified From First Principles in Lean"
+message: "If you use this formalization, please cite both this Lean verification package and the companion Zenodo archive."
+type: software
+authors:
+  - given-names: "Bhavesh"
+    family-names: "Bhatia"
+    email: "bb@tbcresearch.org"
+    affiliation: "TBC Research"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "MIT"
+url: "https://github.com/thebasedcapital/spsp-k500-record"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25775521"
+    description: "Companion Zenodo archive for the Strong Carmichael Pseudoprime record"
+keywords:
+  - "Lean"
+  - "formal verification"
+  - "primality proving"
+  - "Carmichael numbers"
+  - "strong pseudoprimes"

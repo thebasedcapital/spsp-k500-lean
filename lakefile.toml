@@ -1,0 +1,15 @@
+name = "spsp_k500_verified"
+version = "1.0.0"
+defaultTargets = ["SPSP500Verify", "Challenge", "Solution"]
+
+[[lean_lib]]
+name = "SPSP500Verify"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Check"

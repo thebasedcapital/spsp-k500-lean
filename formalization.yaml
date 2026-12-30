@@ -1,0 +1,32 @@
+schema_version: "0.4"
+name: "spsp-k500-verified"
+title: "Machine-Checked Proof of the Strongest Known Prime Imposter, Verified From First Principles in Lean"
+lean_toolchain: "leanprover/lean4:v4.37.1"
+license: "MIT"
+classification:
+  msc2020:
+    - "11Y11"
+    - "11A51"
+    - "11G20"
+    - "68V20"
+  arxiv_categories:
+    - "math.NT"
+    - "cs.LO"
+project:
+  organization: "TBC Research"
+  responsible_maintainers:
+    - "TBC Research"
+  challenge_module: "Challenge"
+  solution_module: "Solution"
+  root_module: "SPSP500Verify"
+  verification_command: "./verify.sh"
+  axioms_allowed:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  forbid_native_decide: true
+  forbid_sorry: true
+sources:
+  - relation: "independently-proves"
+    url: "https://doi.org/10.5281/zenodo.25775521"
+    description: "Pure-kernel Lean proof from first principles of the prime factors, Carmichael property, unbroken strong-pseudoprime streak, and exact first failing prime check."

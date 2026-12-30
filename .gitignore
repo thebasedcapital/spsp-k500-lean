@@ -1,0 +1,7 @@
+.lake/
+*.olean
+*.ilean
+*.ir
+tools/ecpp_gmp_prep
+tools/euler_gmp_prep
+.DS_Store

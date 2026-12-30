@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "spsp_k500_verified",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
