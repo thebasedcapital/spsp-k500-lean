@@ -1,3 +1,6 @@
+> **Moved to [thebasedcapital/math/spsp-k500-lean](https://github.com/thebasedcapital/math/tree/main/spsp-k500-lean).**
+> This standalone repository is archived for historical links and citations. All active files, releases, and future math work live in [`thebasedcapital/math`](https://github.com/thebasedcapital/math).
+
 # Proof, from first principles.
 
 Most composite numbers give themselves away almost immediately under standard primality tests. This one doesn't. Built from three giant primes moving in lockstep, it passes as prime across a longer unbroken streak of checks than any composite number ever found, before finally revealing itself on the very next test.
